@@ -1,2 +1,1 @@
-# EQUINOX
-Wall of shame btw
+## WALL OF SHAME
